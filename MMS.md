@@ -44,7 +44,7 @@ Specific endpoints, signing algorithms, verification headers, deployment hosts, 
 
 ## Naming boundary
 
-`Infinity OS` and `Infinite OS` are not current system names. The `∞` symbol describes infinite-bridge architecture inside **DrMarchand’s OS™**; it does not rename the operating system.
+**DrMarchand’s OS™** is the system identity. **Infinity OS** designates the infinity boundary, while **Infinite OS** designates the infinite component. These are distinct architectural terms, not superseded aliases and not replacement names for the operating system. MMS does not imply that either component is implemented or verified.
 
 ## Evidence rule
 
